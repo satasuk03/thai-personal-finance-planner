@@ -10,6 +10,22 @@
 
 ---
 
+## TL;DR — paste this into Claude Code
+
+Open Claude Code in any folder and paste the whole block:
+
+```
+git clone https://github.com/satasuk03/thai-personal-finance-planner.git
+cd thai-personal-finance-planner
+Read financial-planner/SKILL.md and start interviewing me to build my Thai financial plan. Begin from round 1.
+```
+
+That's it. Claude clones the skill, reads it, and runs the 7-round interview. Your plan files (`1-my-profile.md`, `2-my-budget.md`, …, `5-my-dashboard.html`) get saved in that folder — re-open Claude Code in the same folder anytime to resume.
+
+> Don't have Claude Code? `npm install -g @anthropic-ai/claude-code`. Or use the Cowork-mode install below to upload the `.skill` file directly into the desktop app.
+
+---
+
 ## Why this exists
 
 Most personal-finance AI advice is built around US 401(k)s, Canadian RRSPs, or generic "save 20% of income" rules that ignore how Thailand actually works.

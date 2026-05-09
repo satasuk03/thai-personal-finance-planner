@@ -9,6 +9,22 @@
 
 ---
 
+## TL;DR — copy ก้อนนี้ไปวางใน Claude Code
+
+เปิด Claude Code ในโฟลเดอร์ไหนก็ได้ แล้ววางทั้งก้อนนี้:
+
+```
+git clone https://github.com/satasuk03/thai-personal-finance-planner.git
+cd thai-personal-finance-planner
+ช่วยอ่าน financial-planner/SKILL.md แล้วเริ่มสัมภาษณ์ฉันเพื่อวางแผนการเงิน เริ่มจากรอบ 1 เลย
+```
+
+แค่นั้น Claude จะ clone skill, อ่านไฟล์, แล้วเริ่มสัมภาษณ์ 7 รอบให้ทันที ไฟล์แผน (`1-my-profile.md`, `2-my-budget.md`, …, `5-my-dashboard.html`) จะถูกบันทึกไว้ในโฟลเดอร์นั้น — กลับมาเปิด Claude Code ในโฟลเดอร์เดิมเมื่อไหร่ก็ทำต่อได้
+
+> ยังไม่มี Claude Code? `npm install -g @anthropic-ai/claude-code` หรือใช้ Cowork mode ด้านล่างเพื่ออัปโหลดไฟล์ `.skill` เข้า desktop app ตรง ๆ
+
+---
+
 ## ทำไมต้องมี Skill นี้
 
 ที่ปรึกษาการเงินส่วนตัวเก่ง ๆ คิดค่าตัว 2,000–5,000 บาท/ชั่วโมง คนทั่วไปเข้าไม่ถึง
