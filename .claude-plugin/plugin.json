@@ -1,0 +1,22 @@
+{
+  "name": "thai-personal-finance-planner",
+  "version": "0.1.0",
+  "description": "Claude skill that turns Claude into a personal financial planner for Thai residents — Thai tax rules (ภงด. 90/91), SSF/RMF/Thai ESG/ESGX, ประกันสังคม ม.33/39/40, กบข./PVD, retirement projections, debt strategy, life-event planning. Saves an interactive HTML dashboard, Excel budget, and shareable PDF locally. No data leaves your computer.",
+  "author": {
+    "name": "thai-personal-finance-planner contributors"
+  },
+  "license": "MIT",
+  "skills": ["./financial-planner"],
+  "keywords": [
+    "thai",
+    "thailand",
+    "personal-finance",
+    "budgeting",
+    "tax-planning",
+    "ssf-rmf",
+    "thai-esg",
+    "claude-skill",
+    "ภาษี",
+    "วางแผนการเงิน"
+  ]
+}
